@@ -1,0 +1,11 @@
+{
+  "base_model_name": "facebook/bart-base",
+  "base_model_revision": "aadd2ab0ae0c8268c7c9693540e9904811f36177",
+  "normalization": "Unicode NFKC + whitespace collapse",
+  "input_prefix": "",
+  "max_input_length": 512,
+  "max_target_length": 64,
+  "source_truncation": "longest_first (right truncation)",
+  "target_truncation": "longest_first (right truncation)",
+  "padding": "dynamic per batch via DataCollatorForSeq2Seq; target pad_id=-100 ignored in loss"
+}

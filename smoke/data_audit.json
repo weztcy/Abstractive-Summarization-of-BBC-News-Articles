@@ -1,0 +1,407 @@
+{
+  "environment": {
+    "timestamp_utc": "2026-12-04T04:42:57.466264+00:00",
+    "python_version": "3.15.2",
+    "python_executable": "C:\\Users\\Dimas\\Downloads\\nlp\\nlp_projects\\dataset\\Abstractive Summarization of BBC News Articles\\.venv\\Scripts\\python.exe",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "cpu_count": 16,
+    "torch_version": "2.14.1+cu130",
+    "cuda_available": true,
+    "cuda_device_name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+    "cuda_total_vram_gb": 6.0,
+    "bf16_supported": true,
+    "library_versions": {
+      "datasets": "5.2.0",
+      "transformers": "5.26.0",
+      "matplotlib": "3.11.2",
+      "streamlit": "1.68.0",
+      "rouge_score": "0.1.2"
+    }
+  },
+  "source": {
+    "repo": "EdinburghNLP/xsum",
+    "config": "default",
+    "revision": "7d4d486c2f8ef850b1a11aead99b894ff3dd7da9",
+    "downloaded_at_utc": "2026-12-04T01:59:26.499285+00:00",
+    "local_dataset_path": "C:\\Users\\Dimas\\Downloads\\nlp\\nlp_projects\\dataset\\Abstractive Summarization of BBC News Articles\\dataset"
+  },
+  "schema": {
+    "train": {
+      "num_rows": 204045,
+      "features": {
+        "document": "Value('string')",
+        "summary": "Value('string')",
+        "id": "Value('string')"
+      }
+    },
+    "validation": {
+      "num_rows": 11332,
+      "features": {
+        "document": "Value('string')",
+        "summary": "Value('string')",
+        "id": "Value('string')"
+      }
+    },
+    "test": {
+      "num_rows": 11334,
+      "features": {
+        "document": "Value('string')",
+        "summary": "Value('string')",
+        "id": "Value('string')"
+      }
+    }
+  },
+  "sentence_segmentation_rule": "Rule-based deterministic splitter: NFKC Unicode normalization + whitespace collapse, protecting common English abbreviations (Mr., Mrs., Ms., Dr., Prof., Sr., Jr., St., No., Co., Inc., Ltd., Corp., vs., etc., e.g., i.e., U.S., U.K., E.U., a.m., p.m., months), decimal numbers, and single-letter initials; splitting on [.!?] (plus optional closing quotes/brackets) followed by whitespace and an uppercase letter, digit, or opening quote; falling back to the full normalized text if no boundary matches.",
+  "tokenizer_config": {
+    "model_name": "facebook/bart-base",
+    "tokenizer_class": "RobertaTokenizer",
+    "vocab_size": 50265,
+    "max_input_length": 512,
+    "max_target_length": 64,
+    "input_prefix": ""
+  },
+  "duplication_and_leakage_audit": {
+    "canonical_key_rule": "Unicode NFKC normalization + collapsed whitespace",
+    "cross_split_duplicate_ids": 0,
+    "non_empty_duplicate_doc_groups": 54,
+    "non_empty_duplicate_doc_rows": 244,
+    "cross_split_duplicate_doc_groups": 13,
+    "conflicting_summary_doc_groups": 23,
+    "cross_split_conflicting_summary_groups": 7,
+    "filtering_policy": [
+      "Exclude rows with empty id, empty document, or empty summary.",
+      "Prioritize test > validation > train for cross-split identical canonical documents.",
+      "Preserve all valid test rows; exclude cross-split copies from validation and train.",
+      "Within train, keep first valid occurrence of canonical document and exclude subsequent duplicates (logging same vs conflicting summaries)."
+    ]
+  },
+  "doc_length_boundaries_words": {
+    "source": "train_valid_terciles",
+    "short_max_inclusive": 217.0,
+    "medium_max_inclusive": 408.0
+  },
+  "subset_config": {
+    "seed": 42,
+    "smoke": true,
+    "limits": {
+      "train": 64,
+      "validation": 16,
+      "test": 16
+    },
+    "eval_sampling_strategy": "stratified by train-derived doc_length_group terciles"
+  },
+  "splits": {
+    "train": {
+      "initial_rows": 204045,
+      "valid_after_cleaning_rows": 203832,
+      "final_selected_rows": 64,
+      "excluded_rows": 203981,
+      "exclusion_reasons": {
+        "cross_split_duplicate_in_validation": 55,
+        "cross_split_duplicate_in_test": 43,
+        "intra_train_duplicate_conflicting_summary": 38,
+        "empty_document": 28,
+        "intra_train_duplicate_same_summary": 49,
+        "deterministic_train_subset": 203768
+      },
+      "empty_or_invalid": {
+        "empty_id": 0,
+        "empty_document": 28,
+        "empty_summary": 0
+      },
+      "within_split_duplicate_ids": 0,
+      "doc_length_group_counts_valid": {
+        "medium": 67977,
+        "short": 68081,
+        "long": 67774
+      },
+      "doc_length_group_counts_selected": {
+        "medium": 21,
+        "short": 21,
+        "long": 22
+      },
+      "document_words_valid": {
+        "count": 203832,
+        "min": 3,
+        "mean": 374.12,
+        "median": 295.0,
+        "p75": 491.0,
+        "p90": 754.0,
+        "p95": 927.0,
+        "p99": 1332.0,
+        "max": 29189
+      },
+      "summary_words_valid": {
+        "count": 203832,
+        "min": 1,
+        "mean": 21.1,
+        "median": 21.0,
+        "p75": 24.0,
+        "p90": 27.0,
+        "p95": 29.0,
+        "p99": 36.0,
+        "max": 70
+      },
+      "document_tokens_valid": {
+        "count": 203832,
+        "min": 6,
+        "mean": 471.45,
+        "median": 371.0,
+        "p75": 613.0,
+        "p90": 947.0,
+        "p95": 1166.0,
+        "p99": 1703.0,
+        "max": 35083
+      },
+      "summary_tokens_valid": {
+        "count": 203832,
+        "min": 3,
+        "mean": 28.15,
+        "median": 28.0,
+        "p75": 32.0,
+        "p90": 36.0,
+        "p95": 39.0,
+        "p99": 48.0,
+        "max": 118
+      },
+      "one_sentence_reference_count": 203809,
+      "one_sentence_reference_rate_pct": 99.99,
+      "truncation": {
+        "max_input_length": 512,
+        "truncated_count_valid": 67487,
+        "truncated_pct_valid": 33.11,
+        "truncated_count_selected": 21,
+        "truncated_pct_selected": 32.81,
+        "lost_tokens_all_valid": {
+          "count": 203832,
+          "min": 0,
+          "mean": 118.79,
+          "median": 0.0,
+          "p75": 101.0,
+          "p90": 435.0,
+          "p95": 654.0,
+          "p99": 1191.0,
+          "max": 34571
+        },
+        "lost_tokens_truncated_only": {
+          "count": 67487,
+          "min": 1,
+          "mean": 358.79,
+          "median": 255.0,
+          "p75": 496.0,
+          "p90": 779.0,
+          "p95": 1016.0,
+          "p99": 1646.0,
+          "max": 34571
+        }
+      }
+    },
+    "validation": {
+      "initial_rows": 11332,
+      "valid_after_cleaning_rows": 11326,
+      "final_selected_rows": 16,
+      "excluded_rows": 11316,
+      "exclusion_reasons": {
+        "empty_document": 5,
+        "cross_split_duplicate_in_test": 1,
+        "deterministic_eval_subset": 11310
+      },
+      "empty_or_invalid": {
+        "empty_id": 0,
+        "empty_document": 5,
+        "empty_summary": 0
+      },
+      "within_split_duplicate_ids": 0,
+      "doc_length_group_counts_valid": {
+        "short": 3789,
+        "medium": 3855,
+        "long": 3682
+      },
+      "doc_length_group_counts_selected": {
+        "medium": 6,
+        "short": 5,
+        "long": 5
+      },
+      "document_words_valid": {
+        "count": 11326,
+        "min": 5,
+        "mean": 369.33,
+        "median": 292.0,
+        "p75": 482.0,
+        "p90": 751.0,
+        "p95": 920.75,
+        "p99": 1320.75,
+        "max": 3937
+      },
+      "summary_words_valid": {
+        "count": 11326,
+        "min": 1,
+        "mean": 21.13,
+        "median": 21.0,
+        "p75": 24.0,
+        "p90": 27.0,
+        "p95": 29.0,
+        "p99": 36.0,
+        "max": 86
+      },
+      "document_tokens_valid": {
+        "count": 11326,
+        "min": 8,
+        "mean": 465.17,
+        "median": 367.0,
+        "p75": 603.75,
+        "p90": 944.0,
+        "p95": 1153.0,
+        "p99": 1644.75,
+        "max": 6447
+      },
+      "summary_tokens_valid": {
+        "count": 11326,
+        "min": 5,
+        "mean": 28.15,
+        "median": 28.0,
+        "p75": 32.0,
+        "p90": 36.0,
+        "p95": 39.0,
+        "p99": 48.0,
+        "max": 102
+      },
+      "one_sentence_reference_count": 11326,
+      "one_sentence_reference_rate_pct": 100.0,
+      "truncation": {
+        "max_input_length": 512,
+        "truncated_count_valid": 3659,
+        "truncated_pct_valid": 32.31,
+        "truncated_count_selected": 5,
+        "truncated_pct_selected": 31.25,
+        "lost_tokens_all_valid": {
+          "count": 11326,
+          "min": 0,
+          "mean": 113.35,
+          "median": 0.0,
+          "p75": 91.75,
+          "p90": 432.0,
+          "p95": 641.0,
+          "p99": 1132.75,
+          "max": 5935
+        },
+        "lost_tokens_truncated_only": {
+          "count": 3659,
+          "min": 1,
+          "mean": 350.86,
+          "median": 251.0,
+          "p75": 496.0,
+          "p90": 769.2,
+          "p95": 990.3,
+          "p99": 1488.26,
+          "max": 5935
+        }
+      }
+    },
+    "test": {
+      "initial_rows": 11334,
+      "valid_after_cleaning_rows": 11333,
+      "final_selected_rows": 16,
+      "excluded_rows": 11318,
+      "exclusion_reasons": {
+        "empty_document": 1,
+        "deterministic_eval_subset": 11317
+      },
+      "empty_or_invalid": {
+        "empty_id": 0,
+        "empty_document": 1,
+        "empty_summary": 0
+      },
+      "within_split_duplicate_ids": 0,
+      "doc_length_group_counts_valid": {
+        "long": 3789,
+        "short": 3789,
+        "medium": 3755
+      },
+      "doc_length_group_counts_selected": {
+        "medium": 5,
+        "long": 5,
+        "short": 6
+      },
+      "document_words_valid": {
+        "count": 11333,
+        "min": 3,
+        "mean": 376.18,
+        "median": 295.0,
+        "p75": 492.0,
+        "p90": 749.0,
+        "p95": 926.0,
+        "p99": 1362.68,
+        "max": 10315
+      },
+      "summary_words_valid": {
+        "count": 11333,
+        "min": 2,
+        "mean": 21.1,
+        "median": 21.0,
+        "p75": 24.0,
+        "p90": 27.0,
+        "p95": 29.0,
+        "p99": 37.0,
+        "max": 74
+      },
+      "document_tokens_valid": {
+        "count": 11333,
+        "min": 5,
+        "mean": 473.78,
+        "median": 372.0,
+        "p75": 614.0,
+        "p90": 941.0,
+        "p95": 1170.0,
+        "p99": 1753.04,
+        "max": 13493
+      },
+      "summary_tokens_valid": {
+        "count": 11333,
+        "min": 5,
+        "mean": 28.14,
+        "median": 28.0,
+        "p75": 32.0,
+        "p90": 36.0,
+        "p95": 39.0,
+        "p99": 49.0,
+        "max": 103
+      },
+      "one_sentence_reference_count": 11332,
+      "one_sentence_reference_rate_pct": 99.99,
+      "truncation": {
+        "max_input_length": 512,
+        "truncated_count_valid": 3776,
+        "truncated_pct_valid": 33.32,
+        "truncated_count_selected": 4,
+        "truncated_pct_selected": 25.0,
+        "lost_tokens_all_valid": {
+          "count": 11333,
+          "min": 0,
+          "mean": 120.19,
+          "median": 0.0,
+          "p75": 102.0,
+          "p90": 429.0,
+          "p95": 658.0,
+          "p99": 1241.04,
+          "max": 12981
+        },
+        "lost_tokens_truncated_only": {
+          "count": 3776,
+          "min": 1,
+          "mean": 360.74,
+          "median": 246.5,
+          "p75": 490.0,
+          "p90": 795.0,
+          "p95": 1058.25,
+          "p99": 1735.0,
+          "max": 12981
+        }
+      }
+    }
+  },
+  "artifacts": {
+    "assignments_jsonl": "C:\\Users\\Dimas\\Downloads\\nlp\\nlp_projects\\dataset\\Abstractive Summarization of BBC News Articles\\outputs\\smoke\\splits\\assignments.jsonl",
+    "split_manifest_json": "C:\\Users\\Dimas\\Downloads\\nlp\\nlp_projects\\dataset\\Abstractive Summarization of BBC News Articles\\outputs\\smoke\\splits\\split_manifest.json"
+  }
+}

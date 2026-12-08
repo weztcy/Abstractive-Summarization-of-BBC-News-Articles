@@ -1,0 +1,7 @@
+{
+  "model_name": "lead1",
+  "type": "extractive_deterministic_baseline",
+  "preprocessing": "Unicode NFKC normalization + whitespace collapse (preserve names, numbers, punctuation)",
+  "sentence_segmentation_rule": "Rule-based deterministic splitter: NFKC Unicode normalization + whitespace collapse, protecting common English abbreviations (Mr., Mrs., Ms., Dr., Prof., Sr., Jr., St., No., Co., Inc., Ltd., Corp., vs., etc., e.g., i.e., U.S., U.K., E.U., a.m., p.m., months), decimal numbers, and single-letter initials; splitting on [.!?] (plus optional closing quotes/brackets) followed by whitespace and an uppercase letter, digit, or opening quote; falling back to the full normalized text if no boundary matches.",
+  "fallback_rule": "Return full cleaned non-empty document if segmentation yields no split."
+}

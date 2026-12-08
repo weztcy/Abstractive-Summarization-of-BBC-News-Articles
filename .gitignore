@@ -1,0 +1,66 @@
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*.class
+*.so
+
+# Jupyter, testing, type-checking, linting, coverage
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# IDEs and OS files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+
+# Temporary browser profiles, caches, and ML artifacts
+_edge_tmp_profile/
+**/_edge_tmp_profile/
+.temp_edge_profile*/
+.temp*/
+.cache/
+catboost_info/
+
+# Heavy binary weights & dataset blobs
+*.safetensors
+*.arrow
+*.ckpt
+*.pt
+*.pth
+*.onnx
+*.h5
+
+# Large dataset split directories (>50 MB)
+dataset/raw/
+dataset/train/
+dataset/validation/
+dataset/test/
+
+# Large split assignment tables and heavy smoke/training checkpoints (>50 MB)
+splits/assignments.jsonl
+smoke/models/
+smoke/splits/
+training/checkpoints/

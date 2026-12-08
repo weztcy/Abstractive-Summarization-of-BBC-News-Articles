@@ -1,0 +1,412 @@
+{
+  "evaluation_protocol": {
+    "test_id_hash": "e1afe4512deb10c42d024bda1b977b34ffedaef80e9209ef9fca57f4f4876445",
+    "test_count": 16,
+    "validation_count": 16,
+    "train_count": 64,
+    "doc_length_boundaries_words": {
+      "source": "train_valid_terciles",
+      "short_max_inclusive": 217.0,
+      "medium_max_inclusive": 408.0
+    },
+    "rouge_config": {
+      "metrics": [
+        "rouge1",
+        "rouge2",
+        "rougeL"
+      ],
+      "score_type": "fmeasure",
+      "use_stemmer": true,
+      "scale": "percentage_0_100",
+      "rounding_decimals": 4
+    },
+    "decoding_config": {
+      "strategy": "beam4_len64",
+      "num_beams": 4,
+      "do_sample": false,
+      "max_new_tokens": 64,
+      "min_new_tokens": 8,
+      "no_repeat_ngram_size": 3,
+      "length_penalty": 1.0
+    },
+    "seed": 42
+  },
+  "validation_summary_locked": {
+    "lead1": {
+      "model": "lead1",
+      "split": "validation",
+      "rouge_config": {
+        "metrics": [
+          "rouge1",
+          "rouge2",
+          "rougeL"
+        ],
+        "score_type": "fmeasure",
+        "use_stemmer": true,
+        "scale": "percentage_0_100",
+        "rounding_decimals": 4
+      },
+      "overall": {
+        "count": 16,
+        "rouge1": 12.4719,
+        "rouge2": 1.3837,
+        "rougeL": 8.2198,
+        "avg_pred_words": 19.9375,
+        "avg_target_words": 21.625,
+        "one_sentence_rate": 100.0,
+        "empty_output_rate": 0.0,
+        "scale": "percentage_0_100",
+        "rounding_decimals": 4
+      },
+      "by_doc_length_group": {
+        "short": {
+          "count": 5,
+          "rouge1": 9.0206,
+          "rouge2": 0.0,
+          "rougeL": 7.4042,
+          "avg_pred_words": 20.6,
+          "avg_target_words": 21.6,
+          "one_sentence_rate": 100.0,
+          "empty_output_rate": 0.0,
+          "scale": "percentage_0_100",
+          "rounding_decimals": 4
+        },
+        "medium": {
+          "count": 6,
+          "rouge1": 11.3773,
+          "rouge2": 0.7752,
+          "rougeL": 7.8781,
+          "avg_pred_words": 15.1667,
+          "avg_target_words": 20.6667,
+          "one_sentence_rate": 100.0,
+          "empty_output_rate": 0.0,
+          "scale": "percentage_0_100",
+          "rounding_decimals": 4
+        },
+        "long": {
+          "count": 5,
+          "rouge1": 17.2367,
+          "rouge2": 3.4976,
+          "rougeL": 9.4454,
+          "avg_pred_words": 25.0,
+          "avg_target_words": 22.8,
+          "one_sentence_rate": 100.0,
+          "empty_output_rate": 0.0,
+          "scale": "percentage_0_100",
+          "rounding_decimals": 4
+        }
+      },
+      "by_source_truncated": {
+        "False": {
+          "count": 11,
+          "rouge1": 10.3061,
+          "rouge2": 0.4228,
+          "rougeL": 7.6627,
+          "avg_pred_words": 17.6364,
+          "avg_target_words": 21.0909,
+          "one_sentence_rate": 100.0,
+          "empty_output_rate": 0.0,
+          "scale": "percentage_0_100",
+          "rounding_decimals": 4
+        },
+        "True": {
+          "count": 5,
+          "rouge1": 17.2367,
+          "rouge2": 3.4976,
+          "rougeL": 9.4454,
+          "avg_pred_words": 25.0,
+          "avg_target_words": 22.8,
+          "one_sentence_rate": 100.0,
+          "empty_output_rate": 0.0,
+          "scale": "percentage_0_100",
+          "rounding_decimals": 4
+        }
+      }
+    },
+    "selected_model": {
+      "model": "facebook/bart-base",
+      "split": "validation",
+      "rouge_config": {
+        "metrics": [
+          "rouge1",
+          "rouge2",
+          "rougeL"
+        ],
+        "score_type": "fmeasure",
+        "use_stemmer": true,
+        "scale": "percentage_0_100",
+        "rounding_decimals": 4
+      },
+      "overall": {
+        "count": 16,
+        "rouge1": 21.7072,
+        "rouge2": 5.5281,
+        "rougeL": 17.3266,
+        "avg_pred_words": 42.4375,
+        "avg_target_words": 21.625,
+        "one_sentence_rate": 31.25,
+        "empty_output_rate": 0.0,
+        "scale": "percentage_0_100",
+        "rounding_decimals": 4
+      },
+      "by_doc_length_group": {
+        "short": {
+          "count": 5,
+          "rouge1": 20.8575,
+          "rouge2": 5.9906,
+          "rougeL": 19.2503,
+          "avg_pred_words": 36.6,
+          "avg_target_words": 21.6,
+          "one_sentence_rate": 60.0,
+          "empty_output_rate": 0.0,
+          "scale": "percentage_0_100",
+          "rounding_decimals": 4
+        },
+        "medium": {
+          "count": 6,
+          "rouge1": 25.3054,
+          "rouge2": 8.0399,
+          "rougeL": 19.4722,
+          "avg_pred_words": 41.8333,
+          "avg_target_words": 20.6667,
+          "one_sentence_rate": 16.6667,
+          "empty_output_rate": 0.0,
+          "scale": "percentage_0_100",
+          "rounding_decimals": 4
+        },
+        "long": {
+          "count": 5,
+          "rouge1": 18.2391,
+          "rouge2": 2.0513,
+          "rougeL": 12.828,
+          "avg_pred_words": 49.0,
+          "avg_target_words": 22.8,
+          "one_sentence_rate": 20.0,
+          "empty_output_rate": 0.0,
+          "scale": "percentage_0_100",
+          "rounding_decimals": 4
+        }
+      },
+      "by_source_truncated": {
+        "False": {
+          "count": 11,
+          "rouge1": 23.2836,
+          "rouge2": 7.1084,
+          "rougeL": 19.3714,
+          "avg_pred_words": 39.4545,
+          "avg_target_words": 21.0909,
+          "one_sentence_rate": 36.3636,
+          "empty_output_rate": 0.0,
+          "scale": "percentage_0_100",
+          "rounding_decimals": 4
+        },
+        "True": {
+          "count": 5,
+          "rouge1": 18.2391,
+          "rouge2": 2.0513,
+          "rougeL": 12.828,
+          "avg_pred_words": 49.0,
+          "avg_target_words": 22.8,
+          "one_sentence_rate": 20.0,
+          "empty_output_rate": 0.0,
+          "scale": "percentage_0_100",
+          "rounding_decimals": 4
+        }
+      }
+    }
+  },
+  "test_results": {
+    "lead1": {
+      "model": "lead1",
+      "split": "test",
+      "rouge_config": {
+        "metrics": [
+          "rouge1",
+          "rouge2",
+          "rougeL"
+        ],
+        "score_type": "fmeasure",
+        "use_stemmer": true,
+        "scale": "percentage_0_100",
+        "rounding_decimals": 4
+      },
+      "overall": {
+        "count": 16,
+        "rouge1": 17.3548,
+        "rouge2": 1.1798,
+        "rougeL": 11.6363,
+        "avg_pred_words": 20.875,
+        "avg_target_words": 20.625,
+        "one_sentence_rate": 100.0,
+        "empty_output_rate": 0.0,
+        "scale": "percentage_0_100",
+        "rounding_decimals": 4
+      },
+      "by_doc_length_group": {
+        "short": {
+          "count": 6,
+          "rouge1": 18.7872,
+          "rouge2": 1.3468,
+          "rougeL": 13.1812,
+          "avg_pred_words": 21.8333,
+          "avg_target_words": 21.1667,
+          "one_sentence_rate": 100.0,
+          "empty_output_rate": 0.0,
+          "scale": "percentage_0_100",
+          "rounding_decimals": 4
+        },
+        "medium": {
+          "count": 5,
+          "rouge1": 17.5347,
+          "rouge2": 2.1591,
+          "rougeL": 11.4914,
+          "avg_pred_words": 20.4,
+          "avg_target_words": 15.8,
+          "one_sentence_rate": 100.0,
+          "empty_output_rate": 0.0,
+          "scale": "percentage_0_100",
+          "rounding_decimals": 4
+        },
+        "long": {
+          "count": 5,
+          "rouge1": 15.4561,
+          "rouge2": 0.0,
+          "rougeL": 9.9274,
+          "avg_pred_words": 20.2,
+          "avg_target_words": 24.8,
+          "one_sentence_rate": 100.0,
+          "empty_output_rate": 0.0,
+          "scale": "percentage_0_100",
+          "rounding_decimals": 4
+        }
+      },
+      "by_source_truncated": {
+        "False": {
+          "count": 12,
+          "rouge1": 18.5516,
+          "rouge2": 1.573,
+          "rougeL": 12.4898,
+          "avg_pred_words": 21.1667,
+          "avg_target_words": 19.1667,
+          "one_sentence_rate": 100.0,
+          "empty_output_rate": 0.0,
+          "scale": "percentage_0_100",
+          "rounding_decimals": 4
+        },
+        "True": {
+          "count": 4,
+          "rouge1": 13.7645,
+          "rouge2": 0.0,
+          "rougeL": 9.0759,
+          "avg_pred_words": 20.0,
+          "avg_target_words": 25.0,
+          "one_sentence_rate": 100.0,
+          "empty_output_rate": 0.0,
+          "scale": "percentage_0_100",
+          "rounding_decimals": 4
+        }
+      }
+    },
+    "selected_model": {
+      "model": "facebook/bart-base",
+      "split": "test",
+      "rouge_config": {
+        "metrics": [
+          "rouge1",
+          "rouge2",
+          "rougeL"
+        ],
+        "score_type": "fmeasure",
+        "use_stemmer": true,
+        "scale": "percentage_0_100",
+        "rounding_decimals": 4
+      },
+      "overall": {
+        "count": 16,
+        "rouge1": 26.1899,
+        "rouge2": 7.5404,
+        "rougeL": 19.6781,
+        "avg_pred_words": 47.875,
+        "avg_target_words": 20.625,
+        "one_sentence_rate": 31.25,
+        "empty_output_rate": 0.0,
+        "scale": "percentage_0_100",
+        "rounding_decimals": 4
+      },
+      "by_doc_length_group": {
+        "short": {
+          "count": 6,
+          "rouge1": 22.0133,
+          "rouge2": 3.9771,
+          "rougeL": 17.1535,
+          "avg_pred_words": 46.0,
+          "avg_target_words": 21.1667,
+          "one_sentence_rate": 33.3333,
+          "empty_output_rate": 0.0,
+          "scale": "percentage_0_100",
+          "rounding_decimals": 4
+        },
+        "medium": {
+          "count": 5,
+          "rouge1": 27.8987,
+          "rouge2": 12.8003,
+          "rougeL": 22.7204,
+          "avg_pred_words": 50.8,
+          "avg_target_words": 15.8,
+          "one_sentence_rate": 40.0,
+          "empty_output_rate": 0.0,
+          "scale": "percentage_0_100",
+          "rounding_decimals": 4
+        },
+        "long": {
+          "count": 5,
+          "rouge1": 29.4931,
+          "rouge2": 6.5564,
+          "rougeL": 19.6653,
+          "avg_pred_words": 47.2,
+          "avg_target_words": 24.8,
+          "one_sentence_rate": 20.0,
+          "empty_output_rate": 0.0,
+          "scale": "percentage_0_100",
+          "rounding_decimals": 4
+        }
+      },
+      "by_source_truncated": {
+        "False": {
+          "count": 12,
+          "rouge1": 25.445,
+          "rouge2": 8.2109,
+          "rougeL": 19.7752,
+          "avg_pred_words": 48.6667,
+          "avg_target_words": 19.1667,
+          "one_sentence_rate": 33.3333,
+          "empty_output_rate": 0.0,
+          "scale": "percentage_0_100",
+          "rounding_decimals": 4
+        },
+        "True": {
+          "count": 4,
+          "rouge1": 28.4248,
+          "rouge2": 5.5288,
+          "rougeL": 19.3869,
+          "avg_pred_words": 45.5,
+          "avg_target_words": 25.0,
+          "one_sentence_rate": 25.0,
+          "empty_output_rate": 0.0,
+          "scale": "percentage_0_100",
+          "rounding_decimals": 4
+        }
+      }
+    },
+    "delta_selected_minus_lead1": {
+      "rouge1_diff": 8.8351,
+      "rouge2_diff": 6.3606,
+      "rougeL_diff": 8.0418,
+      "one_sentence_rate_diff": -68.75
+    }
+  },
+  "artifacts": {
+    "evaluation_jsonl": "C:\\Users\\Dimas\\Downloads\\nlp\\nlp_projects\\dataset\\Abstractive Summarization of BBC News Articles\\outputs\\smoke\\predictions\\evaluation.jsonl",
+    "error_analysis_samples_json": "C:\\Users\\Dimas\\Downloads\\nlp\\nlp_projects\\dataset\\Abstractive Summarization of BBC News Articles\\outputs\\smoke\\metrics\\error_analysis_samples.json"
+  }
+}

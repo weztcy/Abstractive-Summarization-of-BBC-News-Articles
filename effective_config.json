@@ -1,0 +1,95 @@
+{
+  "seed": 42,
+  "environment": {
+    "timestamp_utc": "2026-12-04T05:33:35.056623+00:00",
+    "python_version": "3.15.2",
+    "python_executable": "C:\\Users\\Dimas\\Downloads\\nlp\\nlp_projects\\dataset\\Abstractive Summarization of BBC News Articles\\.venv\\Scripts\\python.exe",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "cpu_count": 16,
+    "torch_version": "2.14.1+cu130",
+    "cuda_available": true,
+    "cuda_device_name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+    "cuda_total_vram_gb": 6.0,
+    "bf16_supported": true,
+    "library_versions": {
+      "datasets": "4.5.0",
+      "transformers": "4.57.6",
+      "matplotlib": "3.11.2",
+      "streamlit": "1.68.0",
+      "rouge_score": "0.1.2"
+    }
+  },
+  "data_source": {
+    "repo": "EdinburghNLP/xsum",
+    "config": "default",
+    "revision": "7d4d486c2f8ef850b1a11aead99b894ff3dd7da9",
+    "downloaded_at_utc": "2026-12-04T01:59:26.499285+00:00",
+    "local_dataset_path": "C:\\Users\\Dimas\\Downloads\\nlp\\nlp_projects\\dataset\\Abstractive Summarization of BBC News Articles\\dataset"
+  },
+  "split_manifest": {
+    "seed": 42,
+    "smoke": false,
+    "subset_limits": {
+      "train": 20000,
+      "validation": 1500,
+      "test": null
+    },
+    "model_name": "facebook/bart-base",
+    "max_input_length": 512,
+    "max_target_length": 64,
+    "doc_length_boundaries_words": {
+      "source": "train_valid_terciles",
+      "short_max_inclusive": 217.0,
+      "medium_max_inclusive": 408.0
+    },
+    "selected_counts": {
+      "train": 20000,
+      "validation": 1500,
+      "test": 11333
+    },
+    "selected_id_hashes": {
+      "train": "1a59847ef8e6951ca7dadcde75d70cadfee380a2867d7d8dbdf93e294b92d05d",
+      "validation": "c5cc4600f27a192c0356177bd8a879508b1400fcd7e67b9a085e424c916ce641",
+      "test": "ae3949b80b251fc6f3ac586f0e8bdc8143a471ad2d0ef49451fd2ea5ad8d4b54"
+    }
+  },
+  "preprocessing": {
+    "base_model_name": "facebook/bart-base",
+    "base_model_revision": "aadd2ab0ae0c8268c7c9693540e9904811f36177",
+    "normalization": "Unicode NFKC + whitespace collapse",
+    "input_prefix": "",
+    "max_input_length": 512,
+    "max_target_length": 64,
+    "source_truncation": "longest_first (right truncation)",
+    "target_truncation": "longest_first (right truncation)",
+    "padding": "dynamic per batch via DataCollatorForSeq2Seq; target pad_id=-100 ignored in loss"
+  },
+  "training_hyperparameters": {
+    "optimizer": "adamw_torch",
+    "learning_rate": 3e-05,
+    "lr_scheduler_type": "linear",
+    "warmup_steps": 125,
+    "weight_decay": 0.01,
+    "per_device_train_batch_size": 8,
+    "gradient_accumulation_steps": 2,
+    "effective_batch_size": 16,
+    "epochs_configured": 2.0,
+    "early_stopping_patience": 3,
+    "precision": "bf16",
+    "actual_steps": 2500,
+    "train_duration_sec": 1538.58
+  },
+  "decoding_config": {
+    "strategy": "beam4_len40",
+    "num_beams": 4,
+    "do_sample": false,
+    "max_new_tokens": 40,
+    "min_new_tokens": 8,
+    "no_repeat_ngram_size": 3,
+    "length_penalty": 1.0
+  },
+  "models_saved": {
+    "lead1": "C:\\Users\\Dimas\\Downloads\\nlp\\nlp_projects\\dataset\\Abstractive Summarization of BBC News Articles\\outputs\\models\\lead1",
+    "selected_model": "C:\\Users\\Dimas\\Downloads\\nlp\\nlp_projects\\dataset\\Abstractive Summarization of BBC News Articles\\outputs\\models\\selected_model"
+  }
+}

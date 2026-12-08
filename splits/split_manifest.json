@@ -1,0 +1,27 @@
+{
+  "seed": 42,
+  "smoke": false,
+  "subset_limits": {
+    "train": 20000,
+    "validation": 1500,
+    "test": null
+  },
+  "model_name": "facebook/bart-base",
+  "max_input_length": 512,
+  "max_target_length": 64,
+  "doc_length_boundaries_words": {
+    "source": "train_valid_terciles",
+    "short_max_inclusive": 217.0,
+    "medium_max_inclusive": 408.0
+  },
+  "selected_counts": {
+    "train": 20000,
+    "validation": 1500,
+    "test": 11333
+  },
+  "selected_id_hashes": {
+    "train": "1a59847ef8e6951ca7dadcde75d70cadfee380a2867d7d8dbdf93e294b92d05d",
+    "validation": "c5cc4600f27a192c0356177bd8a879508b1400fcd7e67b9a085e424c916ce641",
+    "test": "ae3949b80b251fc6f3ac586f0e8bdc8143a471ad2d0ef49451fd2ea5ad8d4b54"
+  }
+}

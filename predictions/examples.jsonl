@@ -1,0 +1,4 @@
+{"id": "ex_01_minimal", "summary": "A new public library has opened in Leeds.", "source_truncated": false, "sentence_count": 1, "source_tokens": 20, "max_input_length": 512}
+{"id": "ex_02_short_energy", "summary": "A record amount of wind power has been generated off the coast of Aberdeen.", "source_truncated": false, "sentence_count": 1, "source_tokens": 72, "max_input_length": 512}
+{"id": "ex_03_medium_rail", "summary": "Rail services between Bristol and Cardiff have been disrupted after a signalling failure on the main line.", "source_truncated": false, "sentence_count": 1, "source_tokens": 85, "max_input_length": 512}
+{"id": "ex_04_long_truncated", "summary": "More than 3,000 trees have been planted across Manchester city centre as part of an effort to reduce summer heatwaves.", "source_truncated": true, "sentence_count": 1, "source_tokens": 659, "max_input_length": 512}

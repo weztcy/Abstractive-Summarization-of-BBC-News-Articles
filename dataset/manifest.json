@@ -1,0 +1,23 @@
+{
+  "spec": {
+    "repo": "EdinburghNLP/xsum",
+    "config": null,
+    "folder": "07_summarization",
+    "splits": [
+      "train",
+      "validation",
+      "test"
+    ],
+    "columns": [
+      "document",
+      "summary"
+    ]
+  },
+  "revision": "7d4d486c2f8ef850b1a11aead99b894ff3dd7da9",
+  "rows": {
+    "train": 204045,
+    "validation": 11332,
+    "test": 11334
+  },
+  "downloaded_at_utc": "2026-12-04T01:59:26.499285+00:00"
+}

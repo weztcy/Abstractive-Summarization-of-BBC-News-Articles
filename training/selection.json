@@ -1,0 +1,245 @@
+{
+  "selection_criterion": "Maximum validation ROUGE-L F1 (tie-breakers: one_sentence_rate, ROUGE-1)",
+  "selected_model_id": "facebook/bart-base (beam4_len40)",
+  "base_model_name": "facebook/bart-base",
+  "base_model_revision": "aadd2ab0ae0c8268c7c9693540e9904811f36177",
+  "selected_checkpoint": "checkpoint-2500",
+  "best_eval_loss": 1.96,
+  "training_steps_completed": 2500,
+  "training_steps_planned": 2500,
+  "stopped_early": false,
+  "decoding_config": {
+    "strategy": "beam4_len40",
+    "num_beams": 4,
+    "do_sample": false,
+    "max_new_tokens": 40,
+    "min_new_tokens": 8,
+    "no_repeat_ngram_size": 3,
+    "length_penalty": 1.0
+  },
+  "lead1_validation_metrics": {
+    "model": "lead1",
+    "split": "validation",
+    "rouge_config": {
+      "metrics": [
+        "rouge1",
+        "rouge2",
+        "rougeL"
+      ],
+      "score_type": "fmeasure",
+      "use_stemmer": true,
+      "scale": "percentage_0_100",
+      "rounding_decimals": 4
+    },
+    "overall": {
+      "count": 1500,
+      "rouge1": 16.6664,
+      "rouge2": 1.6774,
+      "rougeL": 12.2791,
+      "avg_pred_words": 20.9987,
+      "avg_target_words": 21.2907,
+      "one_sentence_rate": 100.0,
+      "empty_output_rate": 0.0,
+      "scale": "percentage_0_100",
+      "rounding_decimals": 4
+    },
+    "by_doc_length_group": {
+      "short": {
+        "count": 502,
+        "rouge1": 16.0993,
+        "rouge2": 1.6844,
+        "rougeL": 12.0086,
+        "avg_pred_words": 20.4382,
+        "avg_target_words": 19.9263,
+        "one_sentence_rate": 100.0,
+        "empty_output_rate": 0.0,
+        "scale": "percentage_0_100",
+        "rounding_decimals": 4
+      },
+      "medium": {
+        "count": 510,
+        "rouge1": 17.0432,
+        "rouge2": 1.6365,
+        "rougeL": 12.4553,
+        "avg_pred_words": 20.551,
+        "avg_target_words": 21.398,
+        "one_sentence_rate": 100.0,
+        "empty_output_rate": 0.0,
+        "scale": "percentage_0_100",
+        "rounding_decimals": 4
+      },
+      "long": {
+        "count": 488,
+        "rouge1": 16.8561,
+        "rouge2": 1.7128,
+        "rougeL": 12.3733,
+        "avg_pred_words": 22.043,
+        "avg_target_words": 22.582,
+        "one_sentence_rate": 100.0,
+        "empty_output_rate": 0.0,
+        "scale": "percentage_0_100",
+        "rounding_decimals": 4
+      }
+    },
+    "by_source_truncated": {
+      "False": {
+        "count": 1018,
+        "rouge1": 16.5871,
+        "rouge2": 1.6682,
+        "rougeL": 12.2337,
+        "avg_pred_words": 20.5,
+        "avg_target_words": 20.6621,
+        "one_sentence_rate": 100.0,
+        "empty_output_rate": 0.0,
+        "scale": "percentage_0_100",
+        "rounding_decimals": 4
+      },
+      "True": {
+        "count": 482,
+        "rouge1": 16.8338,
+        "rouge2": 1.6967,
+        "rougeL": 12.3751,
+        "avg_pred_words": 22.0519,
+        "avg_target_words": 22.6183,
+        "one_sentence_rate": 100.0,
+        "empty_output_rate": 0.0,
+        "scale": "percentage_0_100",
+        "rounding_decimals": 4
+      }
+    }
+  },
+  "selected_validation_metrics": {
+    "model": "facebook/bart-base",
+    "split": "validation",
+    "rouge_config": {
+      "metrics": [
+        "rouge1",
+        "rouge2",
+        "rougeL"
+      ],
+      "score_type": "fmeasure",
+      "use_stemmer": true,
+      "scale": "percentage_0_100",
+      "rounding_decimals": 4
+    },
+    "overall": {
+      "count": 1500,
+      "rouge1": 37.777,
+      "rouge2": 15.3247,
+      "rougeL": 30.4879,
+      "avg_pred_words": 16.9087,
+      "avg_target_words": 21.2907,
+      "one_sentence_rate": 100.0,
+      "empty_output_rate": 0.0,
+      "scale": "percentage_0_100",
+      "rounding_decimals": 4
+    },
+    "by_doc_length_group": {
+      "short": {
+        "count": 502,
+        "rouge1": 39.2097,
+        "rouge2": 16.3506,
+        "rougeL": 32.4386,
+        "avg_pred_words": 15.9761,
+        "avg_target_words": 19.9263,
+        "one_sentence_rate": 100.0,
+        "empty_output_rate": 0.0,
+        "scale": "percentage_0_100",
+        "rounding_decimals": 4
+      },
+      "medium": {
+        "count": 510,
+        "rouge1": 39.5641,
+        "rouge2": 16.8391,
+        "rougeL": 32.032,
+        "avg_pred_words": 17.1843,
+        "avg_target_words": 21.398,
+        "one_sentence_rate": 100.0,
+        "empty_output_rate": 0.0,
+        "scale": "percentage_0_100",
+        "rounding_decimals": 4
+      },
+      "long": {
+        "count": 488,
+        "rouge1": 34.4356,
+        "rouge2": 12.6865,
+        "rougeL": 26.8675,
+        "avg_pred_words": 17.5799,
+        "avg_target_words": 22.582,
+        "one_sentence_rate": 100.0,
+        "empty_output_rate": 0.0,
+        "scale": "percentage_0_100",
+        "rounding_decimals": 4
+      }
+    },
+    "by_source_truncated": {
+      "False": {
+        "count": 1018,
+        "rouge1": 39.4384,
+        "rouge2": 16.6426,
+        "rougeL": 32.2373,
+        "avg_pred_words": 16.6473,
+        "avg_target_words": 20.6621,
+        "one_sentence_rate": 100.0,
+        "empty_output_rate": 0.0,
+        "scale": "percentage_0_100",
+        "rounding_decimals": 4
+      },
+      "True": {
+        "count": 482,
+        "rouge1": 34.2682,
+        "rouge2": 12.5411,
+        "rougeL": 26.7931,
+        "avg_pred_words": 17.4606,
+        "avg_target_words": 22.6183,
+        "one_sentence_rate": 100.0,
+        "empty_output_rate": 0.0,
+        "scale": "percentage_0_100",
+        "rounding_decimals": 4
+      }
+    }
+  },
+  "all_decoding_candidates": [
+    {
+      "strategy": "greedy_len40",
+      "num_beams": 1,
+      "max_new_tokens": 40,
+      "rouge1": 36.5328,
+      "rouge2": 13.663,
+      "rougeL": 29.0459,
+      "one_sentence_rate": 100.0,
+      "avg_pred_words": 17.75
+    },
+    {
+      "strategy": "beam2_len40",
+      "num_beams": 2,
+      "max_new_tokens": 40,
+      "rouge1": 37.3684,
+      "rouge2": 14.7767,
+      "rougeL": 29.9105,
+      "one_sentence_rate": 100.0,
+      "avg_pred_words": 17.2733
+    },
+    {
+      "strategy": "beam4_len40",
+      "num_beams": 4,
+      "max_new_tokens": 40,
+      "rouge1": 37.777,
+      "rouge2": 15.3247,
+      "rougeL": 30.4879,
+      "one_sentence_rate": 100.0,
+      "avg_pred_words": 16.9087
+    },
+    {
+      "strategy": "beam4_len56_lp08",
+      "num_beams": 4,
+      "max_new_tokens": 56,
+      "rouge1": 37.6812,
+      "rouge2": 15.3513,
+      "rougeL": 30.485,
+      "one_sentence_rate": 100.0,
+      "avg_pred_words": 16.4833
+    }
+  ],
+  "rationale": "Selected facebook/bart-base with decoding 'beam4_len40' (num_beams=4, max_new_tokens=40) achieving validation ROUGE-L=30.4879 (vs Lead-1 ROUGE-L=12.2791) and 1-sentence compliance=100.0%."
+}
